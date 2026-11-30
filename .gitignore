@@ -1,0 +1,55 @@
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# ENVIRONMENT & SECRETS
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# TESTING
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# PYCHARM / IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# FRONTEND / NODE
+# =========================
+node_modules/
+.npm/
+.npm-cache/
+dist/
+build/
+
+# =========================
+# DATABASE / LOGS
+# =========================
+*.log
+
+# =========================
+# OPERATING SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
